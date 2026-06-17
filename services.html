@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שירותים | עמית דיגיטל — בניית אתרים, אוטומציות, צ'אטבוטים וSEO</title>
+<meta name="description" content="שירותי בניית אתרים, אוטומציות עסקיות, צ'אטבוטים AI וקידום אורגני לעסקים קטנים ובינוניים. עמית דיגיטל — 055-261-5352">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.service-section {
+  padding: 80px 0;
+  border-bottom: 1px solid var(--border);
+}
+.service-section:last-of-type { border-bottom: none; }
+.ss-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+.ss-inner.rev { direction: ltr; }
+.ss-inner.rev > * { direction: rtl; }
+.ss-icon-lg {
+  width: 72px; height: 72px;
+  border-radius: 18px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 34px; margin-bottom: 20px;
+}
+.ss-left h2 { font-size: clamp(24px,3vw,34px); font-weight:900; margin-bottom:12px; }
+.ss-left p  { font-size:15px; color:var(--muted); line-height:1.75; margin-bottom:18px; }
+.ss-features { display:flex; flex-direction:column; gap:10px; margin-bottom:24px; }
+.ss-feature {
+  display:flex; align-items:flex-start; gap:12px;
+  font-size:14px; line-height:1.6;
+}
+.ss-feature .icon { font-size:16px; margin-top:1px; flex-shrink:0; }
+.ss-feature strong { color:var(--text); display:block; }
+.ss-feature span   { color:var(--muted); font-size:13px; }
+.ss-visual {
+  background:var(--card); border:1px solid var(--border);
+  border-radius:var(--r); padding:28px; position:relative;
+}
+.ss-visual-title {
+  font-size:13px; font-weight:700; color:var(--muted);
+  margin-bottom:18px; text-transform:uppercase; letter-spacing:.05em;
+}
+.ss-list { display:flex; flex-direction:column; gap:10px; }
+.ss-item {
+  display:flex; align-items:center; gap:10px;
+  background:rgba(255,255,255,.03); border:1px solid var(--border);
+  border-radius:10px; padding:11px 14px; font-size:14px;
+  transition:border-color .2s;
+}
+.ss-item:hover { border-color:var(--border-h); }
+.ss-item .i { font-size:17px; flex-shrink:0; }
+.ss-item-check { margin-right:auto; color:#4ade80; font-size:16px; }
+.ss-timeline {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:16px;
+}
+.ss-tbox {
+  background:rgba(255,255,255,.03); border:1px solid var(--border);
+  border-radius:10px; padding:14px; text-align:center;
+}
+.ss-tbox strong { display:block; font-size:20px; font-weight:900; color:var(--cyan); margin-bottom:4px; }
+.ss-tbox span   { font-size:12px; color:var(--muted); }
+.process-mini { display:flex; flex-direction:column; gap:12px; }
+.pm-step {
+  display:flex; align-items:flex-start; gap:12px;
+  background:rgba(255,255,255,.03); border:1px solid var(--border);
+  border-radius:10px; padding:14px;
+}
+.pm-num {
+  width:28px; height:28px; flex-shrink:0;
+  background:linear-gradient(135deg,var(--blue),var(--cyan));
+  border-radius:50%; display:flex; align-items:center; justify-content:center;
+  font-size:12px; font-weight:900; color:#fff;
+}
+.pm-text strong { font-size:13px; font-weight:700; display:block; margin-bottom:2px; }
+.pm-text span   { font-size:12px; color:var(--muted); }
+.includes-grid { grid-template-columns:repeat(4,1fr); }
+.inc-card {
+  background:var(--card); border:1px solid var(--border);
+  border-radius:var(--r); padding:22px; text-align:center; transition:all .2s;
+}
+.inc-card:hover { border-color:var(--border-h); transform:translateY(-2px); }
+.inc-card .emoji { font-size:28px; margin-bottom:10px; }
+.inc-card h4 { font-size:14px; font-weight:700; margin-bottom:6px; }
+.inc-card p  { font-size:12px; color:var(--muted); line-height:1.5; }
+@media(max-width:900px) {
+  .ss-inner { grid-template-columns:1fr; gap:32px; }
+  .ss-inner.rev { direction:rtl; }
+  .includes-grid { grid-template-columns:repeat(2,1fr); }
+  .ss-timeline { grid-template-columns:repeat(2,1fr); }
+}
+@media(max-width:600px) {
+  .includes-grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">עמית <span>דיגיטל</span><em>Amit Digital</em></a>
+    <ul class="nav-links">
+      <li><a href="index.html">בית</a></li>
+      <li><a href="services.html" class="active">שירותים</a></li>
+      <li><a href="about.html">אודות</a></li>
+      <li><a href="pricing.html">מחירים</a></li>
+      <li><a href="contact.html">צור קשר</a></li>
+    </ul>
+    <a href="tel:0552615352" class="nav-phone">📞 055-261-5352</a>
+    <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="closeMenu()">🏠 בית</a>
+  <a href="services.html" class="active" onclick="closeMenu()">⚡ שירותים</a>
+  <a href="about.html" onclick="closeMenu()">👤 אודות</a>
+  <a href="pricing.html" onclick="closeMenu()">💰 מחירים</a>
+  <a href="contact.html" onclick="closeMenu()">✉️ צור קשר</a>
+  <a href="tel:0552615352" class="m-phone">📞 055-261-5352</a>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-grid"></div>
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">בית</a> / <span>שירותים</span></div>
+    <div class="tag">כל השירותים</div>
+    <h1>פתרונות דיגיטליים שמביאים <span class="accent">תוצאות אמיתיות</span></h1>
+    <p>לא מוכר טכנולוגיה — מוכר תוצאות. כל שירות נבנה עם מטרה אחת: לצמיח את העסק שלך.</p>
+  </div>
+</div>
+
+<main>
+
+<!-- ── 1. אתרים ── -->
+<div id="websites" style="background:var(--bg)">
+<div class="service-section container">
+  <div class="ss-inner">
+    <div class="ss-left">
+      <div class="ss-icon-lg icon-blue">🌐</div>
+      <div class="tag">שירות 1</div>
+      <h2>בניית אתרים לעסקים</h2>
+      <p>האתר שלך הוא איש המכירות הטוב ביותר שלך — עובד 24/7, לא עייף, לא מפספס לידים. אני בונה אתרים שהם מכונות המרה: עיצוב שמושך עין, טעינה מהירה, ו-SEO בסיס חזק.</p>
+      <div class="ss-features">
+        <div class="ss-feature"><span class="icon">✅</span><div><strong>עיצוב מותאם אישית לעסק שלך</strong><span>לא תבנית גנרית — עיצוב שמספר את הסיפור של העסק שלך</span></div></div>
+        <div class="ss-feature"><span class="icon">✅</span><div><strong>מהיר, ריספונסיב ומותאם מובייל</strong><span>70% מהגלישה היא ממובייל — האתר שלך חייב להיות מושלם בכל מסך</span></div></div>
+        <div class="ss-feature"><span class="icon">✅</span><div><strong>SEO בסיס מובנה</strong><span>כותרות, תגיות, מבנה URL, מהירות — הכל מוכן לגוגל מהיום הראשון</span></div></div>
+        <div class="ss-feature"><span class="icon">✅</span><div><strong>טפסים, וואטסאפ וחיבורי CRM</strong><span>כל ליד נשלח אוטומטית למייל, לוואטסאפ או למערכת הניהול שלך</span></div></div>
+        <div class="ss-feature"><span class="icon">✅</span><div><strong>לוח ניהול פשוט — ניהול עצמאי</strong><span>תוכל לעדכן תמונות, טקסטים ומחירים לבד, ללא ידע טכני</span></div></div>
+        <div class="ss-feature"><span class="icon">✅</span><div><strong>Google Analytics + Search Console</strong><span>תמיד תדע מאין מגיעים הלקוחות שלך ומה עובד</span></div></div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a href="contact.html" class="btn btn-primary">קבל הצעת מחיר ←</a>
+        <a href="pricing.html" class="btn btn-ghost">ראה מחירים</a>
+      </div>
+    </div>
+    <div class="ss-visual">
+      <div class="ss-visual-title">סוגי אתרים שאני בונה</div>
+      <div class="ss-list">
+        <div class="ss-item"><span class="i">🏢</span> אתר תדמית מלא (עד 8 עמודים)<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">🎯</span> דף נחיתה ממיר (1 עמוד)<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">🛒</span> חנות אונליין WooCommerce<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">📅</span> אתר עם מערכת הזמנות<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">👨‍⚕️</span> אתר לבעלי מקצוע<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">🍕</span> אתר למסעדות ועסקי אוכל<span class="ss-item-check">✓</span></div>
+      </div>
+      <div class="ss-timeline">
+        <div class="ss-tbox"><strong>3</strong><span>ימים לדף נחיתה</span></div>
+        <div class="ss-tbox"><strong>5–7</strong><span>ימים לאתר מלא</span></div>
+        <div class="ss-tbox"><strong>10</strong><span>ימים לחנות</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ── 2. אוטומציות ── -->
+<div id="automation" style="background:var(--bg2)">
+<div class="service-section container">
+  <div class="ss-inner rev">
+    <div class="ss-visual">
+      <div class="ss-visual-title">מה ניתן לאוטמט?</div>
+      <div class="process-mini">
+        <div class="pm-step"><div class="pm-num">1</div><div class="pm-text"><strong>ליד נכנס לאתר / וואטסאפ</strong><span>טופס, הודעה, רישום — הכל נקלט אוטומטית</span></div></div>
+        <div class="pm-step"><div class="pm-num">2</div><div class="pm-text"><strong>נוצרת כרטיסייה ב-CRM שלך</strong><span>ב-Monday, HubSpot, Google Sheets — בבחירתך</span></div></div>
+        <div class="pm-step"><div class="pm-num">3</div><div class="pm-text"><strong>לקוח מקבל מייל/SMS אוטומטי</strong><span>אישור קבלה, פרטים, תיאום פגישה — ללא מגע יד</span></div></div>
+        <div class="pm-step"><div class="pm-num">4</div><div class="pm-text"><strong>אתה מקבל סיכום ב-WhatsApp</strong><span>כל פרטי הליד מגיעים אליך מיד, אפילו בזמן שינה</span></div></div>
+        <div class="pm-step"><div class="pm-num">5</div><div class="pm-text"><strong>פולואפ אוטומטי ל-24/48/72 שעות</strong><span>רצף הודעות שמחמם את הליד עד שהוא סוגר</span></div></div>
+      </div>
+    </div>
+    <div class="ss-left">
+      <div class="ss-icon-lg icon-cyan">⚡</div>
+      <div class="tag">שירות 2</div>
+      <h2>אוטומציות עסקיות חכמות</h2>
+      <p>כמה שעות ביום אתה מבלה על עבודה שחוזרת על עצמה? שליחת מיילים, עדכון גיליונות, מעקב אחרי לידים? אוטומציות חכמות מחזירות לך את הזמן הזה — ובאות עם ROI מהיר.</p>
+      <div class="ss-features">
+        <div class="ss-feature"><span class="icon">⚡</span><div><strong>חיסכון של 3–5 שעות עבודה ביום</strong><span>הזמן שאתה מפנה — תשקיע בצמיחה, לא בניהול</span></div></div>
+        <div class="ss-feature"><span class="icon">🔗</span><div><strong>חיבור כל המערכות שלך</strong><span>Make.com, Zapier, n8n — מחבר כל כלי לכל כלי</span></div></div>
+        <div class="ss-feature"><span class="icon">📱</span><div><strong>ניהול לידים 100% אוטומטי</strong><span>מהרגע שנכנס ליד ועד שהוא הופך ללקוח — ללא מגע יד</span></div></div>
+        <div class="ss-feature"><span class="icon">🔄</span><div><strong>סנכרון מלא בין כל הכלים</strong><span>CRM, מייל, וואטסאפ, Google Sheets, Monday ועוד</span></div></div>
+      </div>
+      <a href="contact.html" class="btn btn-primary">אני רוצה לחסוך שעות ←</a>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ── 3. צ'אטבוטים ── -->
+<div id="chatbot" style="background:var(--bg)">
+<div class="service-section container">
+  <div class="ss-inner">
+    <div class="ss-left">
+      <div class="ss-icon-lg icon-purple">🤖</div>
+      <div class="tag">שירות 3</div>
+      <h2>צ'אטבוטים חכמים AI</h2>
+      <p>הצ'אטבוטים שאני בונה לא עובדים עם כפתורים קבועים — הם מבוססי AI אמיתי (Claude / ChatGPT) שמבין שאלות חופשיות, עונה בעברית טבעית, ופועל בדיוק איפה שהלקוחות שלך נמצאים.</p>
+      <div class="ss-features">
+        <div class="ss-feature"><span class="icon">🟢</span><div><strong>WhatsApp Business API</strong><span>הצ'אטבוט יושב ב-WhatsApp שלך ועונה אוטומטית לכל הודעה</span></div></div>
+        <div class="ss-feature"><span class="icon">💬</span><div><strong>צ'אט חכם באתר שלך</strong><span>חלון שיחה שמגיב לשאלות, אוסף פרטים ושולח ליד</span></div></div>
+        <div class="ss-feature"><span class="icon">📸</span><div><strong>Instagram ו-Facebook DM</strong><span>כל DM עם שאלה? הצ'אטבוט עונה מיד — גם בלילה</span></div></div>
+        <div class="ss-feature"><span class="icon">🧠</span><div><strong>AI שמכיר את העסק שלך</strong><span>הצ'אטבוט לומד את המוצרים, המחירים והתהליכים שלך בדיוק</span></div></div>
+        <div class="ss-feature"><span class="icon">📋</span><div><strong>איסוף לידים 24/7</strong><span>שם, טלפון, צורך — הכל נאסף אוטומטית ומגיע אליך</span></div></div>
+      </div>
+      <a href="contact.html" class="btn btn-primary">בנה לי צ'אטבוט ←</a>
+    </div>
+    <div class="ss-visual">
+      <div class="ss-visual-title">צ'אטבוט vs. מענה ידני</div>
+      <div class="ss-list">
+        <div class="ss-item"><span class="i">⏰</span> עונה תוך שניות — 24/7<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">🌍</span> מדבר עברית, ערבית, אנגלית<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">📊</span> אוסף פרטים ושולח לך<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">🔀</span> מעביר לאדם אמיתי בלחיצה<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">📱</span> WhatsApp · אתר · Instagram<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">📈</span> מדווח סטטיסטיקות שיחות<span class="ss-item-check">✓</span></div>
+      </div>
+      <div style="margin-top:16px;padding:14px;background:rgba(37,99,235,.1);border:1px solid rgba(37,99,235,.25);border-radius:10px;font-size:13px;color:var(--muted)">
+        💡 <strong style="color:var(--text)">לקוחות שלי חוסכים בממוצע 3–5 שעות ביום</strong> על מענה ידני לשאלות שחוזרות על עצמן
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ── 4. SEO ── -->
+<div id="seo" style="background:var(--bg2)">
+<div class="service-section container">
+  <div class="ss-inner rev">
+    <div class="ss-visual">
+      <div class="ss-visual-title">מה כולל SEO מלא?</div>
+      <div class="ss-list">
+        <div class="ss-item"><span class="i">🔍</span> מחקר מילות מפתח מעמיק<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">🏗️</span> On-Page SEO (כותרות, תגיות, URL)<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">⚡</span> אופטימיזציית מהירות טעינה<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">📍</span> Google Business Profile<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">✍️</span> תוכן SEO שמדרג ומשכנע<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">🔗</span> בניית קישורים (Link Building)<span class="ss-item-check">✓</span></div>
+        <div class="ss-item"><span class="i">📊</span> דוח ביצועים חודשי<span class="ss-item-check">✓</span></div>
+      </div>
+      <div class="ss-timeline">
+        <div class="ss-tbox"><strong>30</strong><span>יום — שיפורים ראשונים</span></div>
+        <div class="ss-tbox"><strong>60</strong><span>יום — עלייה בדירוגים</span></div>
+        <div class="ss-tbox"><strong>90</strong><span>יום — תנועה אורגנית</span></div>
+      </div>
+    </div>
+    <div class="ss-left">
+      <div class="ss-icon-lg icon-green">📈</div>
+      <div class="tag">שירות 4</div>
+      <h2>קידום אורגני SEO</h2>
+      <p>אם המתחרה שלך מופיע בגוגל לפניך — הוא לוקח ממך לקוחות כל יום. SEO זה לא קסם, זה מתודולוגיה. אני מפעיל מחקר, מבצע אופטימיזציה ובונה תוכן שדוחף אותך למעלה.</p>
+      <div class="ss-features">
+        <div class="ss-feature"><span class="icon">🎯</span><div><strong>מיקוד על מילות מפתח שמביאות לקוחות</strong><span>לא תנועה אקראית — לקוחות שמחפשים בדיוק מה שאתה מציע</span></div></div>
+        <div class="ss-feature"><span class="icon">📍</span><div><strong>Local SEO — הופיע ב"קרוב אלי"</strong><span>אופטימיזציה ל-Google Maps וחיפוש מקומי</span></div></div>
+        <div class="ss-feature"><span class="icon">📄</span><div><strong>תוכן שמדרג ומשכנע</strong><span>בלוג, עמודי שירות, FAQ — תוכן שגוגל אוהב ולקוחות קוראים</span></div></div>
+        <div class="ss-feature"><span class="icon">📊</span><div><strong>מעקב ודוחות חודשיים</strong><span>תמיד תדע איפה אתה עומד ומה השיפורים שנעשו</span></div></div>
+      </div>
+      <a href="contact.html" class="btn btn-primary">שפר את הדירוג שלי ←</a>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ── כולל בכל פרויקט ── -->
+<section class="section" style="background:var(--bg)">
+  <div class="container">
+    <div class="text-center">
+      <div class="tag">כלול בכל פרויקט</div>
+      <h2 class="section-title">מה אתה <span class="accent">תמיד מקבל</span> ממני</h2>
+      <p class="section-sub">ללא קשר לגודל הפרויקט — כל לקוח מקבל את אותה רמת שירות ותשומת לב.</p>
+    </div>
+    <div class="grid includes-grid">
+      <div class="inc-card"><div class="emoji">👤</div><h4>יחס אישי מעמית עצמו</h4><p>לא מזכירה, לא מנהל חשבון — עמית בעצמו בכל שלב</p></div>
+      <div class="inc-card"><div class="emoji">⚡</div><h4>מסירה מהירה</h4><p>מחויבות לזמן מסירה שסוכם — ללא עיכובים ותירוצים</p></div>
+      <div class="inc-card"><div class="emoji">🔄</div><h4>תיקונים ללא הגבלה</h4><p>עד שאתה מרוצה לגמרי — ללא עלות על כל תיקון קטן</p></div>
+      <div class="inc-card"><div class="emoji">📚</div><h4>הדרכה ומסירת ידע</h4><p>לומדים ביחד איך לנהל ולשנות את מה שנבנה</p></div>
+      <div class="inc-card"><div class="emoji">🛡️</div><h4>תמיכה לאחר ההשקה</h4><p>לא נעלמים — זמין לשאלות ותמיכה גם אחרי שהפרויקט הסתיים</p></div>
+      <div class="inc-card"><div class="emoji">💰</div><h4>מחיר שקוף ומוסכם</h4><p>מחיר קבוע מראש — ללא הפתעות, ללא תוספות</p></div>
+      <div class="inc-card"><div class="emoji">📱</div><h4>מותאם לכל מסך</h4><p>כל מה שנבנה עובד מושלם במובייל, טאבלט ומחשב</p></div>
+      <div class="inc-card"><div class="emoji">🔒</div><h4>אבטחה ו-SSL</h4><p>HTTPS, גיבויים אוטומטיים ואבטחה בסיסית בכל אתר</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="section" style="background:var(--bg2)">
+  <div class="container">
+    <div class="text-center">
+      <div class="tag">שאלות נפוצות</div>
+      <h2 class="section-title">שאלות על <span class="accent">השירותים</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">כמה זמן לוקח לבנות אתר?<div class="faq-arrow">▼</div></div><div class="faq-a">דף נחיתה: 3–4 ימים. אתר תדמית מלא: 5–7 ימים. חנות אונליין: 8–12 ימים. פרויקט עם אוטומציות: 7–14 ימים. אני לא מאחר — אם צפוי עיכוב מכל סיבה, מיידע מיד.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">האם הצ'אטבוט מדבר עברית?<div class="faq-arrow">▼</div></div><div class="faq-a">בהחלט. הצ'אטבוטים שאני בונה מבוססי GPT / Claude ועובדים בעברית מושלמת. ניתן להגדיר אותם גם לערבית ואנגלית בו זמנית — תלוי בקהל הלקוחות שלך.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">מתי רואים תוצאות מ-SEO?<div class="faq-arrow">▼</div></div><div class="faq-a">SEO לוקח זמן — זו האמת. שיפורים טכניים ניתן לראות תוך 2–4 שבועות. עלייה בדירוגים: 2–3 חודשים. תנועה משמעותית: 3–6 חודשים. מי שמבטיח תוצאות מיידיות — משקר.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">האם האוטומציות עובדות עם הכלים שיש לי כבר?<div class="faq-arrow">▼</div></div><div class="faq-a">ב-99% מהמקרים — כן. Make.com ו-Zapier מתחברים ל-5,000+ אפליקציות. Google Sheets, Monday, HubSpot, Salesforce, Gmail, WhatsApp, Slack — כמעט כל כלי שיש לך כבר מחובר.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">האם אני צריך ידע טכני לנהל את מה שנבנה?<div class="faq-arrow">▼</div></div><div class="faq-a">לא. אני בונה הכל עם ממשקים ידידותיים ומסביר בדיוק איך להשתמש. האתרים נבנים על WordPress שקל מאוד לניהול עצמאי. מסרטים סרטוני הסבר קצרים לפי הצורך.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="tag">מוכן להתחיל?</div>
+    <h2>איזה שירות הכי<br><span class="accent">מתאים לעסק שלך?</span></h2>
+    <p>שוחח איתי 20 דקות — ואגיד לך בדיוק מה כדאי לעשות ולמה. ללא עלות, ללא התחייבות.</p>
+    <div class="cta-btns">
+      <a href="tel:0552615352" class="btn btn-cyan btn-lg">📞 055-261-5352</a>
+      <a href="contact.html" class="btn btn-outline btn-lg">✉️ שלח פנייה</a>
+    </div>
+    <p class="cta-guarantee"><span>✓</span> ייעוץ ראשוני חינם &nbsp;|&nbsp; <span>✓</span> ללא התחייבות</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">עמית <span>דיגיטל</span><em>Amit Digital</em></div>
+        <p>בניית אתרים, אוטומציות וצ'אטבוטים לעסקים בישראל. פרויקטים שמסתיימים בימים בודדים.</p>
+        <a href="tel:0552615352" class="footer-phone">📞 055-261-5352</a>
+      </div>
+      <div class="footer-col"><h4>שירותים</h4><ul>
+        <li><a href="#websites">בניית אתרים</a></li>
+        <li><a href="#automation">אוטומציות</a></li>
+        <li><a href="#chatbot">צ'אטבוטים AI</a></li>
+        <li><a href="#seo">קידום SEO</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>עמודים</h4><ul>
+        <li><a href="index.html">בית</a></li>
+        <li><a href="about.html">אודות</a></li>
+        <li><a href="pricing.html">מחירים</a></li>
+        <li><a href="contact.html">צור קשר</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>קשר</h4><ul>
+        <li><a href="tel:0552615352">📞 055-261-5352</a></li>
+        <li><a href="https://wa.me/972552615352" target="_blank">💬 WhatsApp</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 עמית דיגיטל</span><span>בניית אתרים · אוטומציות · צ'אטבוטים · SEO</span></div>
+  </div>
+</footer>
+
+<div class="wa-float">
+  <div class="wa-label">דבר עם עמית</div>
+  <a href="https://wa.me/972552615352" class="wa-btn" target="_blank" rel="noopener">
+    <div class="wa-ping"></div>
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+<div class="mobile-bar">
+  <a href="tel:0552615352" class="mb-phone">📞 התקשר</a>
+  <a href="https://wa.me/972552615352" class="mb-wa" target="_blank">💬 WhatsApp</a>
+</div>
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+<script>
+window.addEventListener('scroll',()=>{document.getElementById('navbar').style.background=window.scrollY>50?'rgba(6,12,26,.98)':'rgba(6,12,26,.88)';document.getElementById('scrollTop').classList.toggle('visible',window.scrollY>400);});
+const burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>{const o=mm.classList.toggle('open');burger.setAttribute('aria-expanded',o);});
+function closeMenu(){mm.classList.remove('open');}
+function toggleFaq(el){const item=el.parentElement,isOpen=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));if(!isOpen)item.classList.add('open');}
+</script>
+</body>
+</html>

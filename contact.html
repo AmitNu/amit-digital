@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>צור קשר | עמית דיגיטל — 055-261-5352</title>
+<meta name="description" content="צור קשר עם עמית דיגיטל לבניית אתרים, אוטומציות וצ'אטבוטים. התקשר: 055-261-5352 או שלח הודעת WhatsApp. מענה תוך שעה.">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 48px;
+  align-items: start;
+}
+.contact-methods { display: flex; flex-direction: column; gap: 14px; }
+.cmethod {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 20px 22px;
+  display: flex; align-items: center; gap: 16px;
+  transition: all .2s; text-decoration: none; color: inherit;
+}
+.cmethod:hover { border-color: var(--border-h); transform: translateX(-4px); }
+.cmethod-icon {
+  width: 48px; height: 48px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0;
+}
+.cm-phone  { background: rgba(37,99,235,.15); }
+.cm-wa     { background: rgba(37,211,102,.15); }
+.cm-mail   { background: rgba(6,182,212,.15); }
+.cm-hours  { background: rgba(139,92,246,.15); }
+.cmethod-text strong { display:block; font-size:15px; font-weight:700; margin-bottom:3px; }
+.cmethod-text span   { font-size:13px; color:var(--muted); }
+.cmethod-text .val   { font-size:14px; font-weight:700; color:var(--cyan); }
+.response-promise {
+  background: rgba(37,99,235,.08); border: 1px solid rgba(37,99,235,.25);
+  border-radius: var(--r); padding: 18px 20px;
+  font-size: 14px; color: var(--muted); line-height: 1.65; margin-top: 20px;
+}
+.response-promise strong { color: var(--text); }
+
+/* Form */
+.contact-form-wrap {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 36px;
+}
+.form-title { font-size: 20px; font-weight: 800; margin-bottom: 24px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 7px; margin-bottom: 16px; }
+.form-group label { font-size: 13px; font-weight: 700; color: var(--muted); }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: rgba(255,255,255,.04); border: 1px solid var(--border);
+  border-radius: var(--r-sm); padding: 12px 14px;
+  font-family: 'Heebo', sans-serif; font-size: 14px; color: var(--text);
+  transition: border-color .2s; outline: none; width: 100%; direction: rtl;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color: var(--blue); background: rgba(37,99,235,.06); }
+.form-group select option { background: #0b1428; color: var(--text); }
+.form-group textarea { resize: vertical; min-height: 100px; }
+.form-submit { width: 100%; justify-content: center; font-size: 16px; padding: 15px; margin-top: 8px; }
+.form-note   { font-size: 12px; color: var(--faint); text-align: center; margin-top: 10px; }
+.form-success {
+  display: none; text-align: center; padding: 32px;
+}
+.form-success .check-big { font-size: 56px; margin-bottom: 14px; }
+.form-success h3 { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+.form-success p  { color: var(--muted); font-size: 15px; }
+
+/* Contact quick cards */
+.quick-cards { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; margin-bottom: 48px; }
+.qcard {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 24px; text-align: center; transition: all .2s;
+}
+.qcard:hover { border-color: var(--border-h); transform: translateY(-2px); }
+.qcard .icon { font-size: 32px; margin-bottom: 10px; }
+.qcard h4 { font-size: 15px; font-weight: 800; margin-bottom: 4px; }
+.qcard p  { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+.qcard a  { font-size: 14px; font-weight: 700; color: var(--cyan); }
+
+@media(max-width:900px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .quick-cards  { grid-template-columns: 1fr 1fr; }
+  .form-row     { grid-template-columns: 1fr; }
+}
+@media(max-width:600px) {
+  .quick-cards { grid-template-columns: 1fr; }
+  .contact-form-wrap { padding: 24px 20px; }
+}
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">עמית <span>דיגיטל</span><em>Amit Digital</em></a>
+    <ul class="nav-links">
+      <li><a href="index.html">בית</a></li>
+      <li><a href="services.html">שירותים</a></li>
+      <li><a href="about.html">אודות</a></li>
+      <li><a href="pricing.html">מחירים</a></li>
+      <li><a href="contact.html" class="active">צור קשר</a></li>
+    </ul>
+    <a href="tel:0552615352" class="nav-phone">📞 055-261-5352</a>
+    <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="closeMenu()">🏠 בית</a>
+  <a href="services.html" onclick="closeMenu()">⚡ שירותים</a>
+  <a href="about.html" onclick="closeMenu()">👤 אודות</a>
+  <a href="pricing.html" onclick="closeMenu()">💰 מחירים</a>
+  <a href="contact.html" class="active" onclick="closeMenu()">✉️ צור קשר</a>
+  <a href="tel:0552615352" class="m-phone">📞 055-261-5352</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-grid"></div>
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">בית</a> / <span>צור קשר</span></div>
+    <div class="tag">בוא נדבר</div>
+    <h1>שיחה אחת יכולה <span class="accent">לשנות את העסק שלך</span></h1>
+    <p>ייעוץ ראשוני חינם. בלי לחץ, בלי מכירה. רק שיחה כנה על מה שהעסק שלך צריך.</p>
+  </div>
+</div>
+
+<main>
+
+<!-- QUICK CARDS -->
+<section class="section-sm" style="background:var(--bg2)">
+  <div class="container">
+    <div class="quick-cards">
+      <div class="qcard">
+        <div class="icon">📞</div>
+        <h4>התקשר ישירות</h4>
+        <p>הדרך המהירה ביותר. עמית עצמו עונה.</p>
+        <a href="tel:0552615352">055-261-5352</a>
+      </div>
+      <div class="qcard">
+        <div class="icon">💬</div>
+        <h4>שלח WhatsApp</h4>
+        <p>מענה תוך שעה בשעות הפעילות.</p>
+        <a href="https://wa.me/972552615352?text=שלום עמית, אשמח לקבל ייעוץ" target="_blank">פתח שיחה →</a>
+      </div>
+      <div class="qcard">
+        <div class="icon">✉️</div>
+        <h4>שלח מייל</h4>
+        <p>מענה תוך 24 שעות בכל מקרה.</p>
+        <a href="mailto:amit@amitdigital.co.il">amit@amitdigital.co.il</a>
+      </div>
+      <div class="qcard">
+        <div class="icon">⏰</div>
+        <h4>שעות פעילות</h4>
+        <p>ראשון–שישי, 08:00–21:00</p>
+        <a href="tel:0552615352">התקשר עכשיו</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM + SIDEBAR -->
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Sidebar -->
+      <div>
+        <div class="tag">יצירת קשר</div>
+        <h2 style="font-size:clamp(22px,2.8vw,32px);font-weight:900;margin-bottom:16px;line-height:1.25">דרכים לדבר <span class="accent">עם עמית</span></h2>
+        <p style="font-size:15px;color:var(--muted);line-height:1.7;margin-bottom:28px">בוחר את הדרך שנוחה לך. בכל אחת מהן — עמית בעצמו עונה, לא מזכירה, לא שלוחה.</p>
+        <div class="contact-methods">
+          <a href="tel:0552615352" class="cmethod">
+            <div class="cmethod-icon cm-phone">📞</div>
+            <div class="cmethod-text">
+              <strong>טלפון</strong>
+              <span>מענה מיידי בשעות הפעילות</span>
+              <div class="val">055-261-5352</div>
+            </div>
+          </a>
+          <a href="https://wa.me/972552615352?text=שלום עמית, אשמח לקבל ייעוץ" class="cmethod" target="_blank" rel="noopener">
+            <div class="cmethod-icon cm-wa">💬</div>
+            <div class="cmethod-text">
+              <strong>WhatsApp</strong>
+              <span>מענה תוך שעה · גם בערב</span>
+              <div class="val">שלח הודעה עכשיו →</div>
+            </div>
+          </a>
+          <a href="mailto:amit@amitdigital.co.il" class="cmethod">
+            <div class="cmethod-icon cm-mail">✉️</div>
+            <div class="cmethod-text">
+              <strong>מייל</strong>
+              <span>מענה תוך 24 שעות</span>
+              <div class="val">amit@amitdigital.co.il</div>
+            </div>
+          </a>
+          <div class="cmethod" style="cursor:default">
+            <div class="cmethod-icon cm-hours">⏰</div>
+            <div class="cmethod-text">
+              <strong>שעות פעילות</strong>
+              <span>ראשון–שישי</span>
+              <div class="val">08:00 – 21:00</div>
+            </div>
+          </div>
+        </div>
+        <div class="response-promise">
+          <strong>⚡ מתחייב למענה תוך שעה</strong> בשעות הפעילות.<br>
+          פנייה שנשלחת אחרי 21:00 — תקבל תשובה למחרת בבוקר.
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form-wrap">
+        <div id="formContent">
+          <div class="form-title">📋 שלח פנייה — קבל תשובה תוך שעה</div>
+          <form id="contactForm" onsubmit="submitForm(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">שם מלא *</label>
+                <input type="text" id="fname" name="name" placeholder="שם ושם משפחה" required>
+              </div>
+              <div class="form-group">
+                <label for="fphone">טלפון *</label>
+                <input type="tel" id="fphone" name="phone" placeholder="05X-XXXXXXX" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="femail">כתובת מייל</label>
+              <input type="email" id="femail" name="email" placeholder="amit@example.com">
+            </div>
+            <div class="form-group">
+              <label for="fservice">איזה שירות מעניין אותך? *</label>
+              <select id="fservice" name="service" required>
+                <option value="" disabled selected>בחר שירות</option>
+                <option value="website">🌐 בניית אתר</option>
+                <option value="landing">🎯 דף נחיתה</option>
+                <option value="automation">⚡ אוטומציה עסקית</option>
+                <option value="chatbot">🤖 צ'אטבוט AI</option>
+                <option value="seo">📈 קידום SEO</option>
+                <option value="pro">🔥 חבילת פרו (הכל)</option>
+                <option value="other">🤔 לא בטוח, צריך ייעוץ</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="fbusiness">תחום העסק שלך</label>
+              <input type="text" id="fbusiness" name="business" placeholder="לדוג': מאמן כושר, עורך דין, חנות בגדים...">
+            </div>
+            <div class="form-group">
+              <label for="fbudget">תקציב משוער</label>
+              <select id="fbudget" name="budget">
+                <option value="" disabled selected>בחר טווח</option>
+                <option value="under2k">עד 2,000₪</option>
+                <option value="2k-5k">2,000₪ – 5,000₪</option>
+                <option value="5k-10k">5,000₪ – 10,000₪</option>
+                <option value="over10k">מעל 10,000₪</option>
+                <option value="unknown">לא בטוח עדיין</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="fmsg">ספר לי בקצרה על העסק ומה אתה צריך</label>
+              <textarea id="fmsg" name="message" placeholder="כמה מילים על העסק שלך ומה הכי כואב לך עכשיו בצד הדיגיטלי..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">שלח פנייה — אחזור אליך תוך שעה ⚡</button>
+            <p class="form-note">🔒 הפרטים שלך בטוחים. לא מוכר מידע לאף גורם.</p>
+          </form>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <div class="check-big">✅</div>
+          <h3>הפנייה נשלחה בהצלחה!</h3>
+          <p>תודה! קיבלתי את הפנייה שלך ואחזור אליך תוך שעה בשעות הפעילות.</p>
+          <div style="margin-top:24px;display:flex;flex-direction:column;gap:10px">
+            <a href="tel:0552615352" class="btn btn-primary" style="justify-content:center">📞 לא רוצה לחכות? התקשר עכשיו</a>
+            <a href="https://wa.me/972552615352" class="btn btn-outline" style="justify-content:center" target="_blank">💬 שלח WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--bg2)">
+  <div class="container">
+    <div class="text-center">
+      <div class="tag">שאלות לפני פנייה</div>
+      <h2 class="section-title">שאלות <span class="accent">נפוצות</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">כמה זמן לוקח לקבל הצעת מחיר?<div class="faq-arrow">▼</div></div><div class="faq-a">תוך 24 שעות לאחר שיחה ראשונית קצרה. אני צריך להבין את הצרכים שלך לפני שאוכל לתת הצעה מדויקת — לכן קודם שיחה, אחר כך הצעה.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">האם ניתן להתחיל מיד?<div class="faq-arrow">▼</div></div><div class="faq-a">ברוב המקרים — כן. אם יש לי מקום בלו"ז, מתחילים תוך 1–3 ימי עבודה מרגע אישור ההצעה. לפרויקטים דחופים — תמיד ניתן לדבר.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">מה אני צריך להכין לשיחה הראשונה?<div class="faq-arrow">▼</div></div><div class="faq-a">כלום מיוחד. דע מי הלקוחות שלך, מה השירות / המוצר שלך, ואיזו בעיה אתה רוצה לפתור. השאר — נבין ביחד בשיחה.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">האם עמית עובד עם לקוחות מחוץ לישראל?<div class="faq-arrow">▼</div></div><div class="faq-a">כן. עובד מרחוק עם לקוחות מכל העולם. כל התקשורת והעבודה מתנהלת אונליין — זום, WhatsApp, מייל.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>מחכה לשמוע ממך. <span class="accent">באמת.</span></h2>
+    <p>כל עסק שפנה אלי — קיבל תשובה תוך שעה. אתה הבא.</p>
+    <div class="cta-btns">
+      <a href="tel:0552615352" class="btn btn-cyan btn-lg">📞 055-261-5352</a>
+      <a href="https://wa.me/972552615352?text=שלום עמית, אשמח לשמוע" class="btn btn-outline btn-lg" target="_blank">💬 שלח WhatsApp</a>
+    </div>
+    <p class="cta-guarantee"><span>✓</span> ייעוץ חינם &nbsp;|&nbsp; <span>✓</span> ללא התחייבות &nbsp;|&nbsp; <span>✓</span> מענה תוך שעה</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">עמית <span>דיגיטל</span><em>Amit Digital</em></div>
+        <p>בניית אתרים, אוטומציות וצ'אטבוטים לעסקים בישראל. זמינים לשירותך.</p>
+        <a href="tel:0552615352" class="footer-phone">📞 055-261-5352</a>
+      </div>
+      <div class="footer-col"><h4>שירותים</h4><ul>
+        <li><a href="services.html#websites">בניית אתרים</a></li>
+        <li><a href="services.html#automation">אוטומציות</a></li>
+        <li><a href="services.html#chatbot">צ'אטבוטים AI</a></li>
+        <li><a href="services.html#seo">קידום SEO</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>עמודים</h4><ul>
+        <li><a href="index.html">בית</a></li>
+        <li><a href="about.html">אודות</a></li>
+        <li><a href="pricing.html">מחירים</a></li>
+        <li><a href="contact.html">צור קשר</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>קשר</h4><ul>
+        <li><a href="tel:0552615352">📞 055-261-5352</a></li>
+        <li><a href="https://wa.me/972552615352" target="_blank">💬 WhatsApp</a></li>
+        <li><a href="mailto:amit@amitdigital.co.il">✉️ מייל</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 עמית דיגיטל</span><span>בניית אתרים · אוטומציות · צ'אטבוטים · SEO</span></div>
+  </div>
+</footer>
+
+<div class="wa-float">
+  <div class="wa-label">דבר עם עמית</div>
+  <a href="https://wa.me/972552615352" class="wa-btn" target="_blank" rel="noopener">
+    <div class="wa-ping"></div>
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+<div class="mobile-bar">
+  <a href="tel:0552615352" class="mb-phone">📞 התקשר</a>
+  <a href="https://wa.me/972552615352" class="mb-wa" target="_blank">💬 WhatsApp</a>
+</div>
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+
+<script>
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').style.background=window.scrollY>50?'rgba(6,12,26,.98)':'rgba(6,12,26,.88)';
+  document.getElementById('scrollTop').classList.toggle('visible',window.scrollY>400);
+});
+const burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>{const o=mm.classList.toggle('open');burger.setAttribute('aria-expanded',o);});
+function closeMenu(){mm.classList.remove('open');}
+function toggleFaq(el){const item=el.parentElement,isOpen=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));if(!isOpen)item.classList.add('open');}
+
+function submitForm(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('.form-submit');
+  btn.textContent = '⏳ שולח...';
+  btn.disabled = true;
+  // Simulate send (replace with real endpoint)
+  setTimeout(() => {
+    document.getElementById('formContent').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  }, 1200);
+}
+</script>
+</body>
+</html>
